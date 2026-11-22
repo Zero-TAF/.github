@@ -25,7 +25,7 @@ Definitions: [ztaf-foundations — the founding paper](https://github.com/Zero-T
 | [ztaf-foundations](https://github.com/Zero-TAF/ztaf-foundations) | W1 | Founding paper, three breaks, nine components, ZT glossary, non-goals, misconception ladder |
 | [ztaf-landscape](https://github.com/Zero-TAF/ztaf-landscape) | W1 | Landscape survey, claim-by-claim differentiation, corrections register, standards engagement |
 | [ztaf-adoption](https://github.com/Zero-TAF/ztaf-adoption) | W1 | The adoption methodology: how an organization practices zero-trust agency |
-| `ztaf-spec` · `ztaf-architecture` | W2 | Normative clauses; reference architecture and threat model — gated by CR |
+| [ztaf-spec](https://github.com/Zero-TAF/ztaf-spec) · [ztaf-architecture](https://github.com/Zero-TAF/ztaf-architecture) | W2 | The normative specification: eight trust dimensions, trust clauses (ZT-SEC), conformance clauses (ZT-CC), mandate format + schema, decision-record schema, Tough Grades; the reference architecture: layered view, trust boundaries, runtime loop, topologies (ZT-ARC), threat model |
 | `ztaf-evidence` · `ztaf-mandate` | W3 | Evidence plane; mandate chain — gated by CR |
 | `ztaf-reference-harness` · `ztaf-registry` | W4 | Reference decision point; registries — gated by CR |
 | `ztaf-conformance` · `ztaf-evaluation` | W5 | Conformance, certification, **Tough Grades TG-0..TG-4**; behavioural verification — gated by CR |
