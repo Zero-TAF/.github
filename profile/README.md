@@ -17,6 +17,35 @@ Agent identity · delegation chain with signed mandate · zero standing privileg
 
 Definitions: [ztaf-foundations — the founding paper](https://github.com/Zero-TAF/ztaf-foundations/blob/main/docs/founding-paper.md).
 
+## Quick start — card to grade card in five commands
+
+The toolchain is one continuous path: an agent discovery card goes in, a graded, evidenced decision point comes out.
+
+```bash
+# 1. See the loop run end to end: bootstrap an agent from an Agentic Operations
+#    card + profile, then permit / escalate / deny three actions, writing the
+#    registry, a signed status list, and an evidence export.
+pip install cryptography && pip install \
+  https://github.com/Zero-TAF/ztaf-mandate/archive/refs/heads/main.tar.gz \
+  https://github.com/Zero-TAF/ztaf-evidence/archive/refs/heads/main.tar.gz
+git clone https://github.com/Zero-TAF/ztaf-reference-harness && cd ztaf-reference-harness
+python -m ztaf_harness.cli demo
+
+# 2. Run the must-fail set — the things that MUST fail.
+git clone https://github.com/Zero-TAF/ztaf-conformance && cd ztaf-conformance
+python -m ztaf_conformance.cli fixtures
+
+# 3. Audit a deployment bundle: grade card out, clause failures named.
+python -m ztaf_conformance.cli audit --bundle bundle.json
+
+# 4. Baseline the behaviour, then watch it drift (or not).
+python -m ztaf_evaluation.cli baseline --store evidence-export.json
+python -m ztaf_evaluation.cli check --store evidence-export.json --baseline baseline.json
+
+# 5. Read the adoption methodology before you enforce anything:
+#    https://github.com/Zero-TAF/ztaf-adoption
+```
+
 ## The estate
 
 | Repository | Wave | Owns |
@@ -27,8 +56,8 @@ Definitions: [ztaf-foundations — the founding paper](https://github.com/Zero-T
 | [ztaf-adoption](https://github.com/Zero-TAF/ztaf-adoption) | W1 | The adoption methodology: how an organization practices zero-trust agency |
 | [ztaf-spec](https://github.com/Zero-TAF/ztaf-spec) · [ztaf-architecture](https://github.com/Zero-TAF/ztaf-architecture) | W2 | The normative specification: eight trust dimensions, trust clauses (ZT-SEC), conformance clauses (ZT-CC), mandate format + schema, decision-record schema, Tough Grades; the reference architecture: layered view, trust boundaries, runtime loop, topologies (ZT-ARC), threat model |
 | [ztaf-evidence](https://github.com/Zero-TAF/ztaf-evidence) · [ztaf-mandate](https://github.com/Zero-TAF/ztaf-mandate) | W3 | The substrate: hash-chained decision-record store, RFC 6962-style batch roots, SCITT anchoring profile; the mandate-chain reference implementation with golden vectors |
-| `ztaf-reference-harness` · `ztaf-registry` | W4 | Reference decision point; registries — gated by CR |
-| `ztaf-conformance` · `ztaf-evaluation` | W5 | Conformance, certification, **Tough Grades TG-0..TG-4**; behavioural verification — gated by CR |
+| [ztaf-reference-harness](https://github.com/Zero-TAF/ztaf-reference-harness) · [ztaf-registry](https://github.com/Zero-TAF/ztaf-registry) | W4 | The reference decision point (runtime loop, **Agentic Operations adapters**, `ztaf-harness` demo); the registry (mandates, agents, provenance, signed status lists, `ztaf-registry` CLI) |
+| [ztaf-conformance](https://github.com/Zero-TAF/ztaf-conformance) · [ztaf-evaluation](https://github.com/Zero-TAF/ztaf-evaluation) | W5 | Must-fail fixtures and **`ztaf-audit`** (bundle in → grade card out); behavioural verification and **`ztaf-eval`** (baseline, drift, canaries) |
 | `ztaf-examples` · `ztaf-bindings` | W6 | Worked exemplars; cross-programme bindings — gated by CR |
 
 The authority ladder descends: a repository depends on the tier below it, never on the tier above it.
