@@ -8,8 +8,8 @@
 Zero-TAF is an open architecture and assurance model for agentic systems. Three breaks from enterprise zero trust:
 
 1. **The protected unit moves from access to decision.** Agents do not request resources; they exercise delegated authority to take decisions.
-2. **Agent identity is minted per task** and delegated down a chain of signed mandates — not held as a stable principal with a stable perimeter.
-3. **The decision point sits outside the model context**, not merely outside the network.
+2. **Agent identity is minted per task** and delegated down a chain of signed mandates, not held as a stable principal with a stable perimeter.
+3. **The decision point sits outside the model context**, and not outside the “network” of actions and interactions.
 
 ## The nine components
 
