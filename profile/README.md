@@ -62,20 +62,22 @@ python -m ztaf_evaluation.cli check --store evidence-export.json --baseline base
 
 The authority ladder descends: a repository depends on the tier below it, never on the tier above it.
 
-## Relationship to the wider programme estate
+## Relationship to the wider resource estate
 
 Zero-TAF is the trust discipline in a family of sibling programmes. Each remains the authority in its own layer; nobody copies anybody:
 
 - **Agentic Operating Procedure (AOP)** — [agentic-operating-procedure](https://github.com/agentic-operating-procedure): the procedure discipline. AOP realises Zero-TAF as a profile — its authority check runs outside the model context (SEC-1/SEC-2), its credentials are issued after approval (SEC-3), its case record is append-only and tamper-evident (SEC-8), and its decision-rights ladder over five risk axes (ADR-0006) seeds our Tough Grades.
 - **World Semantic Foundation (WSF)** — [World-Semantic-Foundation](https://github.com/World-Semantic-Foundation): foundational concepts. Zero-TAF specializes them for the trust domain (mandate, decision, delegation).
 - **Enterprise Semantics (ES)** — [Enterprise-Semantics](https://github.com/Enterprise-Semantics): the canonical enterprise-concept registry and mapping assertions.
-- **OpenDEA** — [technehub-labs](https://github.com/technehub-labs): digital enterprise architecture — guardrails, controls, digital identities, agent foundry catalogs that Zero-TAF binds to.
+- **OpenDEA** — [technehub-labs](https://github.com/technehub-labs): an Open Digital Enterprise Architecture (OpenDEA) — guardrails, controls, digital identities, agent foundry catalogs that Zero-TAF binds to.
 - **MAMA** — [Measuring-Automation-Managing-Autonomy](https://github.com/Measuring-Automation-Managing-Autonomy): measuring and managing autonomy; autonomy rungs align with Tough Grades.
 - **Source Engineering** — [Source-Engineering](https://github.com/Source-Engineering): grounding AI-based decisions with source integrity; Zero-TAF decision evidence is a specialization of that grounding.
 
 ## Standards posture
 
-We cite, never copy (ADR-ZTAF-0004): NIST (SP 800-207; agent-identity design tenets, 27 Oct 2026; AI Agent Standards Initiative), IETF (OAuth token exchange and chaining; SCITT RFC 9943; Transaction Tokens for Agents), OWASP (Agentic Top 10), CSA (Agentic Trust Framework), ISO/IEC 42001, MITRE ATLAS, and the open attestation standards OVERT and Proof-of-Control. We agree with the NIST ten tenets and claim nothing they assert — Zero-TAF is the **runtime binding**: mandates as verifiable artifacts, decisions as enforced events, evidence as third-party-verifiable records, grades as the output. Positioning claim-by-claim: [ztaf-landscape](https://github.com/Zero-TAF/ztaf-landscape).
+We cite, never copy (ADR-ZTAF-0004): NIST (SP 800-207; agent-identity design tenets, 27 Oct 2026; AI Agent Standards Initiative), IETF (OAuth token exchange and chaining; SCITT RFC 9943; Transaction Tokens for Agents), OWASP (Agentic Top 10), CSA (Agentic Trust Framework), ISO/IEC 42001, MITRE ATLAS, and the open attestation standards OVERT and Proof-of-Control. 
+We agree with the NIST ten tenets and claim nothing they assert — Zero-TAF is the **runtime binding**: mandates as verifiable artifacts, decisions as enforced events, evidence as third-party-verifiable records, grades as the output. 
+Positioning claim-by-claim: [ztaf-landscape](https://github.com/Zero-TAF/ztaf-landscape).
 
 ## Licence
 
