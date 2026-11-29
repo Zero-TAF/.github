@@ -81,4 +81,4 @@ Positioning claim-by-claim: [ztaf-landscape](https://github.com/Zero-TAF/ztaf-la
 
 ## Licence
 
-MIT across the estate.
+MIT across the estate — all fifteen repositories, verified exhaustively (ADR-ZTAF-0008). Deliberate divergence, recorded on both sides: the sibling AOP estate is Apache-2.0 under its own ADR-0013; neither estate copies the other, licence included.
