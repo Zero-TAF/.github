@@ -1,6 +1,6 @@
 # Zero-Trust Agent Framework (Zero-TAF)
 
-**Zero Tough.**
+**Zero Tough.** · **Site: [zero-taf.github.io](https://zero-taf.github.io/)**
 
 > **No agent, tool, delegation, or action is implicitly trusted.**
 > **In agentic systems, the trust boundary is the decision.**
@@ -58,6 +58,7 @@ python -m ztaf_evaluation.cli check --store evidence-export.json --baseline base
 | [ztaf-evidence](https://github.com/Zero-TAF/ztaf-evidence) · [ztaf-mandate](https://github.com/Zero-TAF/ztaf-mandate) | W3 | The substrate: hash-chained decision-record store, RFC 6962-style batch roots, SCITT anchoring profile; the mandate-chain reference implementation with golden vectors |
 | [ztaf-reference-harness](https://github.com/Zero-TAF/ztaf-reference-harness) · [ztaf-registry](https://github.com/Zero-TAF/ztaf-registry) | W4 | The reference decision point (runtime loop, **Agentic Operations adapters**, `ztaf-harness` demo); the registry (mandates, agents, provenance, signed status lists, `ztaf-registry` CLI) |
 | [ztaf-conformance](https://github.com/Zero-TAF/ztaf-conformance) · [ztaf-evaluation](https://github.com/Zero-TAF/ztaf-evaluation) | W5 | Must-fail fixtures and **`ztaf-audit`** (bundle in → grade card out); behavioural verification and **`ztaf-eval`** (baseline, drift, canaries) |
+| [Zero-TAF.github.io](https://github.com/Zero-TAF/Zero-TAF.github.io) (this site) | — | The programme site at [zero-taf.github.io](https://zero-taf.github.io/) — a rendering surface; it invents no normative content (CR-ZTAF-011) |
 | [ztaf-examples](https://github.com/Zero-TAF/ztaf-examples) · [ztaf-bindings](https://github.com/Zero-TAF/ztaf-bindings) | W6 | Byte-reproducible exemplars — a RAN anomaly agent profiled against the AOP exemplar's domain, a payments agent aligned to MAS SAFR — from discovery card to grade card; cross-programme binding assertions (AOP, AO, WSF/ES, OpenDEA, MAMA, SE) |
 
 The authority ladder descends: a repository depends on the tier below it, never on the tier above it.
