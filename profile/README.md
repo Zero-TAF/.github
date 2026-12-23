@@ -86,7 +86,7 @@ Zero-TAF's proposed extension is to consume a versioned AIVSS assessment as evid
 
 These dimensions remain distinct. An AIVSS result does not grant or revoke authority, determine a Tough Grade, or independently dictate permit/deny. The decision point uses verified vulnerability posture as a bounded policy input and selects an appropriate, evidence-backed disposition. Zero-TAF does not reproduce or modify OWASP's scoring method; OWASP remains authoritative for AIVSS semantics.
 
-**Status:** this integration is proposed under [CR-ZTAF-012](https://github.com/Zero-TAF/ztaf-governance/blob/main/change-requests/CR-ZTAF-012.md). It is not yet a normative Zero-TAF requirement or an implemented runtime capability. No OWASP endorsement or acceptance is implied.
+**Status:** [CR-ZTAF-012](https://github.com/Zero-TAF/ztaf-governance/blob/main/change-requests/CR-ZTAF-012.md) has been accepted for staged implementation. The integration is not yet a normative Zero-TAF requirement or an implemented runtime capability. No OWASP endorsement or acceptance is implied.
 
 ## Standards posture
 
